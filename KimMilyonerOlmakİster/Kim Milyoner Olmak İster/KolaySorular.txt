@@ -1,0 +1,6 @@
+Türkiye'nin başkenti neresidir?:A) İstanbul:B) Ankara:C) İzmir:D) Antalya:B) Ankara:Mehmet; B) Ankara:Aslı; B) Ankara:İlker; B) Ankara:Ayşe; B) Ankara
+Güneş hangi yönden doğar?:A) Kuzey:B) Güney:C) Doğu:D) Batı:C) Doğu:Mehmet; C) Doğu:Aslı; C) Doğu:İlker; C) Doğu:Ayşe; C) Doğu
+Bir haftada kaç gün vardır?:A) 5:B) 6:C) 7:D) 8:C) 7:Mehmet; Cevap B) Ankara:Aslı; Cevap B) Ankara:İlker; Cevap B) Ankara:Ayşe; Cevap B) Ankara
+Türkiye'nin en uzun nehri hangisidir?:A) Fırat:B) Kızılırmak:C) Dicle:D) Sakarya:B) Kızılırmak:Mehmet; B) Kızılırmak:Aslı; B) Kızılırmak:İlker; B) Kızılırmak:Ayşe; B) Kızılırmak
+Hangi hayvan "ormanın kralı" olarak bilinir?:A) Aslan:B) Kaplan:C) Fil:D) Kurt:A) Aslan:Mehmet; A) Aslan:Aslı; A) Aslan:İlker;A) Aslan:Ayşe; A) Aslan
+Ay hangi gezegenin uydusudur?:A) Mars:B) Venüs:C) Dünya:D) Jüpiter:C) Dünya:Mehmet; C) Dünya:Aslı; C) Dünya:İlker; C) Dünya:Ayşe; C) Dünya
